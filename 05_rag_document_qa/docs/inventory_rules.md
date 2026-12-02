@@ -1,4 +1,4 @@
-# Inventory Rules (Sample Printing Co. — demo document)
+# Inventory Rules (Sample Printing Co. — sample document)
 
 ## Stock counts
 A full stock count is done at the end of every quarter. High-value items such as CTP plates and ink are cycle-counted every week.
