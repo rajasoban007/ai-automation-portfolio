@@ -1,5 +1,5 @@
-# Demo 06: Streaming LLM API Backend (FastAPI)
-> **Demo project. The offline test provider stands in for the model; the Claude streaming provider is included.**
+# Project 06: Streaming LLM API Backend (FastAPI)
+> **Portfolio project.** The offline test provider stands in for the model; the Claude streaming provider is included.
 
 **What it does:** a production-style API in front of an LLM.
 - `POST /v1/chat` streams output as Server-Sent Events (or returns one JSON response), with an `X-Request-ID` on every response.
