@@ -1,4 +1,4 @@
-# Supplier Policy (Sample Printing Co. — demo document)
+# Supplier Policy (Sample Printing Co. — sample document)
 
 ## Approved suppliers
 Paper may only be bought from suppliers on the approved list. A new supplier needs two quotes compared and sign-off from the procurement manager before the first order.
