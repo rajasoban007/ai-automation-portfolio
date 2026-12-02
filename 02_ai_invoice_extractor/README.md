@@ -1,7 +1,5 @@
 # Demo 02: AI Invoice Extractor
-> **Demo project built with synthetic sample invoices. Not client work.**
-
-**Problem:** accounts and purchasing teams re-key supplier invoices by hand, which is slow and error-prone. Duplicates and arithmetic errors get paid.
+> **Portfolio project.** Ships with sample invoices so you can run it end to end without real company data.**Problem:** accounts and purchasing teams re-key supplier invoices by hand, which is slow and error-prone. Duplicates and arithmetic errors get paid.
 
 **What it does:**
 1. Reads supplier invoices as PDFs. Every supplier uses a different layout and different labels.
