@@ -1,7 +1,5 @@
 # Demo 04: Orders → Inventory Sync (API integration)
-> **Demo project against a bundled mock store API with sample data. Not client work.**
-
-**Problem:** online orders and the stock sheet drift apart. Staff update stock by hand, cancellations get forgotten, and items oversell.
+> **Portfolio project.** Runs against a bundled mock store API, so you can try it without a live store.**Problem:** online orders and the stock sheet drift apart. Staff update stock by hand, cancellations get forgotten, and items oversell.
 
 **What it does (scheduled, e.g. every 15 minutes):**
 1. Calls the store's REST API with a bearer token. It pulls only orders **changed since the last run**, follows **cursor pagination**, and **retries 429 and 5xx errors** with backoff.
