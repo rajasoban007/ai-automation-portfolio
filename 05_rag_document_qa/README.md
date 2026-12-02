@@ -1,7 +1,5 @@
 # Demo 05: Document Q&A (RAG) with an Evaluation Suite
-> **Demo project built with sample policy documents. Not client work.**
-
-**What it does:** answers staff questions from company documents, with citations, and refuses when the documents don't contain the answer. Docs are split by section, retrieved with BM25 plus a client-editable domain glossary, and answered either by Claude (grounded prompt + JSON-schema structured output: answer, citations, answerable) or by an offline extractive baseline.
+> **Portfolio project.** Ships with sample policy documents so you can run it end to end without real company data.**What it does:** answers staff questions from company documents, with citations, and refuses when the documents don't contain the answer. Docs are split by section, retrieved with BM25 plus a client-editable domain glossary, and answered either by Claude (grounded prompt + JSON-schema structured output: answer, citations, answerable) or by an offline extractive baseline.
 
 **Evaluation (20 questions, including 5 reworded and 2 unanswerable), offline baseline:**
 
