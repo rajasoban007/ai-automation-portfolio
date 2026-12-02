@@ -1,6 +1,6 @@
 # AI & Python Automation Portfolio
 
-Eight small, tested demo projects by **Soban Farooq** (Python & AI engineer, Lahore). Each one solves a real operations problem end to end — LLM apps, document AI, evaluation, data pipelines and API integrations.
+Eight tested portfolio projects by **Soban Farooq** (Python & AI engineer, Lahore). Each one solves a real operations problem end to end — LLM apps, document AI, evaluation, data pipelines and API integrations.
 
 > **Portfolio projects.** Each one ships with sample data, so you can run it end to end without real company data. (Client work is confidential and not published here.) LLM features run on your own Anthropic or OpenAI key; every project also has an offline mode so the tests run without a key.
 
@@ -27,6 +27,6 @@ Each folder has its own README with what it does, honest notes on its limits, an
 
 ## About me
 
-BS Electrical Engineering (Bahria University). By day I run production and procurement at a printing and publishing company, so these demos are built around the invoices, purchase orders, stock and supplier data that operations teams actually handle.
+BS Electrical Engineering (Bahria University). By day I run production and procurement at a printing and publishing company, so these projects are built around the invoices, purchase orders, stock and supplier data that operations teams actually handle.
 
 Available for freelance work on Upwork and Contra (contra.com/sobanfarooq).
