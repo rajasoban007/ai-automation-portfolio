@@ -2,7 +2,7 @@
 
 Eight small, tested demo projects by **Soban Farooq** (Python & AI engineer, Lahore). Each one solves a real operations problem end to end — LLM apps, document AI, evaluation, data pipelines and API integrations.
 
-> **All projects are demos built with synthetic or sample data. None of them is client work.** LLM features run on your own Anthropic or OpenAI key; every project also has an offline mode so the tests run without a key.
+> **Portfolio projects.** Each one ships with sample data, so you can run it end to end without real company data. (Client work is confidential and not published here.) LLM features run on your own Anthropic or OpenAI key; every project also has an offline mode so the tests run without a key.
 
 | # | Project | What it shows | Tests |
 |---|---|---|---|
