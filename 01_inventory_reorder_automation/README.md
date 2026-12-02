@@ -1,7 +1,5 @@
 # Demo 01: Inventory Reorder Automation
-> **Demo project built with synthetic sample data. Not client work.**
-
-**Problem:** small manufacturers and distributors reorder from memory or gut feel. Stock runs out and production stops, or cash sits tied up in overstock.
+> **Portfolio project.** Ships with sample data so you can run it end to end without real company data.**Problem:** small manufacturers and distributors reorder from memory or gut feel. Stock runs out and production stops, or cash sits tied up in overstock.
 
 **What it does (one command, scheduled weekly):**
 1. Reads a stock list (on hand, on order, supplier, lead time, MOQ) and the usage history. Any ERP, Excel or Sheets export works.
