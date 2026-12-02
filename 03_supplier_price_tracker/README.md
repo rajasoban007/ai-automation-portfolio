@@ -1,7 +1,5 @@
 # Demo 03: Supplier Price Tracker (data pipeline)
-> **Demo project built with synthetic supplier price lists. Not client work.**
-
-**Problem:** purchasing teams get price lists from many suppliers in different formats, currencies and item codes. Price rises slip through unnoticed, and nobody knows who is cheapest this week.
+> **Portfolio project.** Ships with sample supplier price lists so you can run it end to end without real company data.**Problem:** purchasing teams get price lists from many suppliers in different formats, currencies and item codes. Price rises slip through unnoticed, and nobody knows who is cheapest this week.
 
 **What it does (one scheduled run per week):**
 1. **Extract.** Reads each supplier's own format: a CSV in USD, an Excel sheet priced in **PKR**, and a JSON API export.
