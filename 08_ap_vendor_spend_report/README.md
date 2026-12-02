@@ -1,7 +1,5 @@
 # Demo 08: AP & Vendor-Spend Report from an Accounting API
-> **Demo project against a bundled mock accounting API with sample data. Not client work. Not a live QuickBooks or Xero integration.**
-
-**Problem:** finance teams export bills from QuickBooks/Xero every week, rebuild the vendor-spend and AP-aging sheets by hand, and only notice a missing or double-entered bill when a supplier chases payment.
+> **Portfolio project.** Runs against a bundled mock accounting API, so you can try it without a live QuickBooks or Xero account; only the API client changes for a real ledger.**Problem:** finance teams export bills from QuickBooks/Xero every week, rebuild the vendor-spend and AP-aging sheets by hand, and only notice a missing or double-entered bill when a supplier chases payment.
 
 **What it does (scheduled, e.g. every Monday 07:00):**
 1. Connects with the **OAuth2 refresh-token flow** and refreshes the short-lived access token automatically when it expires mid-run.
