@@ -1,4 +1,4 @@
-# Quality and Returns (Sample Printing Co. — demo document)
+# Quality and Returns (Sample Printing Co. — sample document)
 
 ## Incoming inspection
 Every paper delivery is checked for grammage, size and moisture. Ten reams are sampled from each lot.
