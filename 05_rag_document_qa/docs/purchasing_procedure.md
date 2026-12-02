@@ -1,4 +1,4 @@
-# Purchasing Procedure (Sample Printing Co. — demo document)
+# Purchasing Procedure (Sample Printing Co. — sample document)
 
 ## Purchase orders
 Every purchase above PKR 50,000 needs a purchase order approved by the procurement manager. Orders above PKR 500,000 also need the managing director's approval.
