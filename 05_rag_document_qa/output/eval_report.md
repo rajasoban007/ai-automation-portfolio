@@ -1,4 +1,4 @@
-# RAG evaluation report (offline mode) - demo, sample documents
+# RAG evaluation report (offline mode) - sample documents
 
 | Metric | Score |
 |---|---|
