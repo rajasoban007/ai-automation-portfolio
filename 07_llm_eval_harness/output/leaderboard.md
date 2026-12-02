@@ -1,4 +1,4 @@
-# Leaderboard (demo, synthetic data)
+# Leaderboard (sample data)
 
 | Candidate | Exact match | supplier | po_number | quantity | delivery_date | p50 latency | $/1k docs |
 |---|---|---|---|---|---|---|---|
